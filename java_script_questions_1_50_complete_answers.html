@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>JavaScript Questions 1–50</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            padding: 20px;
+            background-color: #f9f9f9;
+        }
+        h1, h2 {
+            color: #2c3e50;
+        }
+        pre {
+            background: #eee;
+            padding: 10px;
+            overflow-x: auto;
+        }
+        .question {
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<h1>JavaScript Examination Questions (1 – 50)</h1>
+
+<h2>Section A: Data Types</h2>
+<div class="question">
+<p><strong>1. What is a data type in JavaScript?</strong><br>A data type defines the type of value a variable can hold.</p>
+</div>
+<div class="question">
+<p><strong>2. Five data types in JavaScript:</strong></p>
+<ul>
+<li>Number</li>
+<li>String</li>
+<li>Boolean</li>
+<li>Undefined</li>
+<li>Object</li>
+</ul>
+</div>
+<div class="question">
+<p><strong>3. Explain Number, String, and Boolean with examples.</strong></p>
+<pre>
+let age = 15;        // Number
+let name = "Alex";  // String
+let isStudent = true; // Boolean
+</pre>
+</div>
+
+<h2>Section B: Conditional Statements & Loops</h2>
+<div class="question">
+<p><strong>4. What is a conditional statement?</strong><br>A statement used to make decisions based on conditions.</p>
+</div>
+<div class="question">
+<p><strong>5. Types of conditional statements:</strong></p>
+<ul>
+<li>if</li>
+<li>if...else</li>
+<li>if...else if...else</li>
+<li>switch</li>
+</ul>
+</div>
+<div class="question">
+<p><strong>6. Syntax of if statement:</strong></p>
+<pre>
+if (condition) {
+  // code
+}
+</pre>
+</div>
+<div class="question">
+<p><strong>7. Difference between if and if...else:</strong><br>if runs code when condition is true; if...else runs alternative code when false.</p>
+</div>
+<div class="question">
+<p><strong>8. Purpose of else if:</strong><br>Used to test multiple conditions.</p>
+</div>
+<div class="question">
+<p><strong>9. Check if number is positive, negative, or zero:</strong></p>
+<pre>
+let num = 5;
+if (num > 0) console.log("Positive");
+else if (num < 0) console.log("Negative");
+else console.log("Zero");
+</pre>
+</div>
+<div class="question">
+<p><strong>10. What happens if no condition is true?</strong><br>The else block runs, or nothing happens if else is absent.</p>
+</div>
+<div class="question">
+<p><strong>11. Use of switch statement:</strong><br>Selects code to run based on a value.</p>
+</div>
+<div class="question">
+<p><strong>12. Two differences between switch and if...else:</strong></p>
+<ul>
+<li>switch checks fixed values; if checks conditions</li>
+<li>if handles ranges; switch does not</li>
+</ul>
+</div>
+<div class="question">
+<p><strong>13. Display day of the week using switch:</strong></p>
+<pre>
+let day = 1;
+switch(day) {
+  case 1: console.log("Monday"); break;
+  default: console.log("Invalid");
+}
+</pre>
+</div>
+<div class="question">
+<p><strong>14. What is a loop?</strong><br>A structure that repeats code while a condition is true.</p>
+</div>
+<div class="question">
+<p><strong>15. Types of loops:</strong> for, while, do...while</p>
+</div>
+<div class="question">
+<p><strong>16. Syntax of for loop:</strong></p>
+<pre>
+for (let i = 0; i < 5; i++) {
+  console.log(i);
+}
+</pre>
+</div>
+<div class="question">
+<p><strong>17. Print 1 to 10:</strong></p>
+<pre>
+for (let i = 1; i <= 10; i++) console.log(i);
+</pre>
+</div>
+<div class="question">
+<p><strong>18. Infinite loop:</strong><br>A loop that never ends.</p>
+</div>
+<div class="question">
+<p><strong>19. Cause of infinite loop:</strong><br>Not updating loop variable.</p>
+</div>
+<div class="question">
+<p><strong>20. Avoid infinite loop:</strong><br>Update variables and use break.</p>
+</div>
+<div class="question">
+<p><strong>21. break statement:</strong><br>Stops loop execution.</p>
+</div>
+<div class="question">
+<p><strong>22. continue statement:</strong><br>Skips current iteration.</p>
+</div>
+<div class="question">
+<p><strong>23. Skip even numbers (1–10):</strong></p>
+<pre>
+for (let i = 1; i <= 10; i++) {
+  if (i % 2 === 0) continue;
+  console.log(i);
+}
+</pre>
+</div>
+<div class="question">
+<p><strong>24. While condition false at start:</strong><br>Loop will not run.</p>
+</div>
+<div class="question">
+<p><strong>25. Real-life use of loop:</strong><br>Displaying student names.</p>
+</div>
+
+<h2>Section C: Boolean Data Type</h2>
+<div class="question">
+<p><strong>26. Boolean data type:</strong><br>Stores true or false.</p>
+</div>
+<div class="question">
+<p><strong>27. Boolean values:</strong> true, false</p>
+</div>
+<div class="question">
+<p><strong>28. Boolean expression:</strong><br>An expression that returns true or false.</p>
+</div>
+<div class="question">
+<p><strong>29. Examples:</strong> 5 > 3, 10 === 7</p>
+</div>
+<div class="question">
+<p><strong>30. Use of logical operators:</strong><br>Combine conditions.</p>
+</div>
+<div class="question">
+<p><strong>31. Logical operators:</strong> &&, ||, !</p>
+</div>
+<div class="question">
+<p><strong>32. true && false = false</strong></p>
+</div>
+<div class="question">
+<p><strong>33. true || false = true</strong></p>
+</div>
+<div class="question">
+<p><strong>34. NOT operator:</strong><br>Reverses Boolean value.</p>
+</div>
+<div class="question">
+<p><strong>35. Check if number is >10 and <50:</strong></p>
+<pre>
+number > 10 && number < 50
+</pre>
+</div>
+
+<h2>Section D: Prefix & Postfix Operators</h2>
+<div class="question">
+<p><strong>36. Increment operator:</strong><br>Increases value by 1.</p>
+</div>
+<div class="question">
+<p><strong>37. Decrement operator example:</strong></p>
+<pre>
+let x = 5;
+x--;
+</pre>
+</div>
+<div class="question">
+<p><strong>38. Prefix vs Postfix:</strong><br>Prefix increments first; postfix increments after use.</p>
+</div>
+<div class="question">
+<p><strong>39. Prefix increment example:</strong></p>
+<pre>
+let x = 5;
+let y = ++x;
+</pre>
+</div>
+<div class="question">
+<p><strong>40. Postfix increment example:</strong></p>
+<pre>
+let x = 5;
+let y = x++;
+</pre>
+</div>
+<div class="question">
+<p><strong>41. Output:</strong> 5</p>
+</div>
+<div class="question">
+<p><strong>42. Value of x:</strong> 6</p>
+</div>
+<div class="question">
+<p><strong>43. Output:</strong> 11</p>
+</div>
+<div class="question">
+<p><strong>44. Reason for difference:</strong><br>Order of increment.</p>
+</div>
+<div class="question">
+<p><strong>45. Prefix & Postfix decrement:</strong></p>
+<pre>
+let a = 5;
+console.log(--a);
+let b = 5;
+console.log(b--);
+</pre>
+</div>
+
+<h2>Section E: Mixed Questions</h2>
+<div class="question">
+<p><strong>46. Print odd numbers (1–20):</strong></p>
+<pre>
+for (let i = 1; i <= 20; i++) {
+  if (i % 2 !== 0) console.log(i);
+}
+</pre>
+</div>
+<div class="question">
+<p><strong>47. Check even or odd:</strong></p>
+<pre>
+let n = 7;
+if (n % 2 === 0) console.log("Even");
+else console.log("Odd");
+</pre>
+</div>
+<div class="question">
+<p><strong>48. Count 1–5 using do...while:</strong></p>
+<pre>
+let i = 1;
+do {
+  console.log(i);
+  i++;
+} while (i <= 5);
+</pre>
+</div>
+<div class="question">
+<p><strong>49. Condition age ≥ 18:</strong></p>
+<pre>
+age >= 18
+</pre>
+</div>
+<div class="question">
+<p><strong>50. Use of Boolean in control flow:</strong><br>They decide which code runs in conditions and loops.</p>
+</div>
+
+</body>
+</html>
