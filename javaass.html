@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>JavaScript Practical Questions (1–50)</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6f8;
+      padding: 20px;
+      line-height: 1.6;
+    }
+    h1 {
+      text-align: center;
+      color: #333;
+    }
+    h2 {
+      color: #1a73e8;
+      margin-top: 30px;
+    }
+    pre {
+      background: #222;
+      color: #0f0;
+      padding: 15px;
+      overflow-x: auto;
+      border-radius: 5px;
+    }
+    .question {
+      margin-bottom: 25px;
+    }
+  </style>
+</head>
+<body>
+
+<h1>JavaScript Practical Questions (1–50)</h1>
+
+<h2>Data Types & Variables</h2>
+
+<div class="question">
+<b>1.</b>
+<pre>
+let studentName = "John";
+let age = 16;
+let isRegistered = true;
+let score = 85;
+</pre>
+</div>
+
+<div class="question">
+<b>2.</b>
+<pre>
+console.log(typeof "Hello");
+console.log(typeof 45);
+console.log(typeof true);
+console.log(typeof null);
+console.log(typeof undefined);
+console.log(typeof {});
+</pre>
+</div>
+
+<div class="question">
+<b>3.</b>
+<pre>
+let prices = [200, 450, 300, 150, 500];
+console.log(prices.length);
+</pre>
+</div>
+
+<div class="question">
+<b>4.</b>
+<pre>
+let user = {
+  username: "admin",
+  email: "admin@gmail.com",
+  isActive: true
+};
+</pre>
+</div>
+
+<div class="question">
+<b>5.</b>
+<pre>
+let x;
+console.log(typeof x);
+</pre>
+</div>
+
+<div class="question">
+<b>6.</b>
+<pre>
+let num = Number("150");
+console.log(num + 50);
+</pre>
+</div>
+
+<div class="question">
+<b>7.</b>
+<pre>
+let arr = [1, 2, 3];
+console.log(Array.isArray(arr));
+</pre>
+</div>
+
+<div class="question">
+<b>8.</b>
+<pre>
+let value = null;
+console.log(typeof value);
+</pre>
+</div>
+
+<div class="question">
+<b>9.</b>
+<pre>
+let mixed = ["Book", 10, true, null];
+</pre>
+</div>
+
+<div class="question">
+<b>10.</b>
+<pre>
+let a = 10;
+let b = "10";
+console.log(a == b);
+console.log(a === b);
+</pre>
+</div>
+
+<h2>Operators</h2>
+
+<div class="question">
+<b>11.</b>
+<pre>
+let x1 = 20;
+let x2 = 10;
+console.log(x1 + x2);
+console.log(x1 - x2);
+console.log(x1 * x2);
+console.log(x1 / x2);
+</pre>
+</div>
+
+<div class="question">
+<b>12.</b>
+<pre>
+console.log(20 > 15);
+</pre>
+</div>
+
+<div class="question">
+<b>13.</b>
+<pre>
+let n = 7;
+console.log(n % 2 === 0 ? "Even" : "Odd");
+</pre>
+</div>
+
+<div class="question">
+<b>14.</b>
+<pre>
+let p = 5;
+console.log(++p);
+
+let q = 5;
+console.log(q++);
+console.log(q);
+</pre>
+</div>
+
+<div class="question">
+<b>15.</b>
+<pre>
+let age = 18;
+let citizen = true;
+console.log(age >= 18 && citizen);
+</pre>
+</div>
+
+<div class="question">
+<b>16.</b>
+<pre>
+console.log(10 + "5");
+</pre>
+</div>
+
+<div class="question">
+<b>17.</b>
+<pre>
+let username = "admin";
+let password = "1234";
+console.log(username === "admin" && password === "1234");
+</pre>
+</div>
+
+<div class="question">
+<b>18.</b>
+<pre>
+let num2 = -5;
+console.log(num2 >= 0 ? "Positive" : "Negative");
+</pre>
+</div>
+
+<div class="question">
+<b>19.</b>
+<pre>
+let v = 10;
+v += 5;
+v -= 2;
+v *= 2;
+console.log(v);
+</pre>
+</div>
+
+<div class="question">
+<b>20.</b>
+<pre>
+let a1 = 5;
+let b1 = a1++;
+console.log(a1, b1);
+</pre>
+</div>
+
+<div class="question">
+<b>21.</b>
+<pre>
+let m = 10;
+let n1 = "10";
+console.log(m !== n1);
+</pre>
+</div>
+
+<div class="question">
+<b>22.</b>
+<pre>
+let role = "moderator";
+console.log(role === "admin" || role === "moderator");
+</pre>
+</div>
+
+<div class="question">
+<b>23.</b>
+<pre>
+let c = 8;
+let d = 4;
+console.log(c + d, c - d, c * d, c / d);
+</pre>
+</div>
+
+<div class="question">
+<b>24.</b>
+<pre>
+console.log(true + false);
+</pre>
+</div>
+
+<h2>Expressions</h2>
+
+<div class="question"><b>25.</b>
+<pre>
+let num3 = 30;
+console.log(num3 >= 10 && num3 <= 50);
+</pre></div>
+
+<div class="question"><b>26.</b>
+<pre>
+5 * (10 + 2)
+</pre></div>
+
+<div class="question"><b>27.</b>
+<pre>
+let area = length * width;
+</pre></div>
+
+<div class="question"><b>28.</b>
+<pre>
+10 + 5 * 2
+</pre></div>
+
+<div class="question"><b>29.</b>
+<pre>
+x > y
+</pre></div>
+
+<div class="question"><b>30.</b>
+<pre>
+(a + b) > 100
+</pre></div>
+
+<div class="question"><b>31.</b>
+<pre>
+num % 5 === 0
+</pre></div>
+
+<div class="question"><b>32.</b>
+<pre>
+age >= 18 && age <= 60
+</pre></div>
+
+<div class="question"><b>33.</b>
+<pre>
+(principal * rate * time) / 100
+</pre></div>
+
+<div class="question"><b>34.</b>
+<pre>
+(a + b) / c
+</pre></div>
+
+<div class="question"><b>35.</b>
+<pre>
+"Total score is " + 90
+</pre></div>
+
+<h2>Functions</h2>
+
+<div class="question"><b>36.</b>
+<pre>
+function welcome() {
+  console.log("Welcome to JavaScript");
+}
+</pre></div>
+
+<div class="question"><b>37.</b>
+<pre>
+function add(a, b) {
+  return a + b;
+}
+</pre></div>
+
+<div class="question"><b>38.</b>
+<pre>
+function evenOdd(num) {
+  return num % 2 === 0 ? "Even" : "Odd";
+}
+</pre></div>
+
+<div class="question"><b>39.</b>
+<pre>
+function celsiusToFahrenheit(c) {
+  return (c * 9/5) + 32;
+}
+</pre></div>
+
+<div class="question"><b>40.</b>
+<pre>
+function greet(name) {
+  console.log("Hello, " + name);
+}
+</pre></div>
+
+<div class="question"><b>41.</b>
+<pre>
+function square(n) {
+  return n * n;
+}
+</pre></div>
+
+<div class="question"><b>42.</b>
+<pre>
+// Function declaration is hoisted
+// Function expression is not hoisted
+</pre></div>
+
+<div class="question"><b>43.</b>
+<pre>
+let subtract = function(a, b) {
+  return a - b;
+};
+</pre></div>
+
+<div class="question"><b>44.</b>
+<pre>
+function largest(a, b, c) {
+  return Math.max(a, b, c);
+}
+</pre></div>
+
+<div class="question"><b>45.</b>
+<pre>
+function countToTen() {
+  for (let i = 1; i <= 10; i++) {
+    console.log(i);
+  }
+}
+</pre></div>
+
+<div class="question"><b>46.</b>
+<pre>
+function isLoggedIn(status) {
+  return status ? "Logged in" : "Not logged in";
+}
+</pre></div>
+
+<div class="question"><b>47.</b>
+<pre>
+function arrayLength(arr) {
+  return arr.length;
+}
+</pre></div>
+
+<div class="question"><b>48.</b>
+<pre>
+function containsJS(text) {
+  return text.includes("JS");
+}
+</pre></div>
+
+<div class="question"><b>49.</b>
+<pre>
+function showMessage() {
+  console.log("JavaScript is powerful!");
+}
+showMessage();
+</pre></div>
+
+<div class="question"><b>50.</b>
+<pre>
+function totalWithDiscount(price) {
+  return price - (price * 0.10);
+}
+</pre></div>
+
+</body>
+</html>
